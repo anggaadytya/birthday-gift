@@ -1,0 +1,97 @@
+@import "tailwindcss";
+
+@theme {
+  --font-handwritten: "Caveat", cursive, sans-serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+@layer base {
+  html,
+  body {
+    font-family: var(--font-sans);
+    background-color: #FFF5F8;
+    color: #4A2535;
+    overflow-x: hidden;
+  }
+
+  .font-handwritten {
+    font-family: var(--font-handwritten);
+  }
+}
+
+@keyframes floatBob {
+  0%, 100% {
+    transform: translateY(0px) rotate(-1.5deg);
+  }
+  50% {
+    transform: translateY(-8px) rotate(1.5deg);
+  }
+}
+
+@keyframes twinkleStar {
+  0%, 100% {
+    opacity: 0.3;
+    transform: scale(0.85) rotate(0deg);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.15) rotate(12deg);
+  }
+}
+
+@keyframes candleFlicker {
+  0%, 100% {
+    transform: scaleY(1) scaleX(1) rotate(-2deg);
+    opacity: 0.95;
+  }
+  50% {
+    transform: scaleY(1.12) scaleX(0.92) rotate(2deg);
+    opacity: 1;
+  }
+}
+
+@keyframes musicBar {
+  0%, 100% {
+    transform: scaleY(0.35);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+.animate-float-bob {
+  animation: floatBob 4.2s ease-in-out infinite;
+}
+
+.animate-twinkle {
+  animation: twinkleStar 2.8s ease-in-out infinite;
+}
+
+.animate-candle {
+  animation: candleFlicker 0.9s ease-in-out infinite;
+  transform-origin: bottom center;
+}
+
+.animate-music-bar-1 {
+  animation: musicBar 0.7s ease-in-out infinite;
+  transform-origin: bottom center;
+}
+.animate-music-bar-2 {
+  animation: musicBar 0.55s ease-in-out 0.15s infinite;
+  transform-origin: bottom center;
+}
+.animate-music-bar-3 {
+  animation: musicBar 0.8s ease-in-out 0.3s infinite;
+  transform-origin: bottom center;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-float-bob,
+  .animate-twinkle,
+  .animate-candle,
+  .animate-music-bar-1,
+  .animate-music-bar-2,
+  .animate-music-bar-3 {
+    animation: none !important;
+  }
+}

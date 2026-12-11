@@ -1,0 +1,6 @@
+{
+  "name": "Petal & Post — Botanical Birthday Studio",
+  "description": "An interactive happy birthday celebration with animated botanical blooms and a personalized keepsake greeting card generator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
